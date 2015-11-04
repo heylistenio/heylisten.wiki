@@ -50,10 +50,10 @@ Test Nicknames
 Test Voting  
 
 ##TO DO
-message on who added a song
-add remove, up/down vote  buttons
-get nickname before announcing connection
-set a limit for room length
+* message on who added a song
+* add remove, up/down vote  buttons to playlist
+* get nickname before announcing connection
+* move url parsers to maml
 
 ## Room OPs to do list
 1. add a db
