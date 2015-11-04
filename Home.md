@@ -29,7 +29,6 @@ plObj = {
 ## Testing:
 
 Make sure all elements of the website are displayed properly
-(which they aren't thanks to Rott being a lazy asshole)
 
 Simple test playlist:
 * https://www.youtube.com/watch?v=qAeybdD5UoQ
